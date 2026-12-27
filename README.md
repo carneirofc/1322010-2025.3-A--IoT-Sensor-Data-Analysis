@@ -1,5 +1,8 @@
 # Análise de Dados de Dispositivos IoT e de Sensores — Unidade 3
 
+![python: 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)
+![UFJF](https://img.shields.io/badge/UFJF-informational)
+
 Atividade da Unidade 3 (pré-processamento) da disciplina 1322010-2025.3-A, UFJF.
 Propõe um pipeline de pré-processamento para um sensor de vibração industrial
 (1 leitura/s, ausências, picos falsos, ruído e vários regimes de operação) e o
